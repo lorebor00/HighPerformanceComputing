@@ -1,5 +1,5 @@
 # HighPerformanceComputing
-* Parallel version of the Manber-Myers algorithm for suffix array construction, applied to the problem of finding the Longest Repeated Substring. The project  * includes an OpenMP parallel version, leveraging multi-threaded radix sort and prefix-doubling, and a CUDA parallel version, based on merge-path strategy and * GPU memory optimization. Performance scripts for evaluation has been conducted on different-size input files, comparing execution times, scalability, and    * speedup.
+Parallel version of the Manber-Myers algorithm for suffix array construction, applied to the problem of finding the Longest Repeated Substring. The project includes an OpenMP parallel version, leveraging multi-threaded radix sort and prefix-doubling, and a CUDA parallel version, based on merge-path strategy and GPU memory optimization. Performance scripts for evaluation has been conducted on different-size input files, comparing execution times, scalability, and speedup.
 
 ## Requiremnts
 * Python3
